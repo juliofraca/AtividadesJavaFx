@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.atividadefx6.HelloController">
+   <children>
+      <VBox layoutX="23.0" layoutY="14.0" prefHeight="21.0" prefWidth="142.0">
+         <children>
+            <Label text="Selecione o Tipo de Pão" />
+            <ComboBox fx:id="cbxPao" prefWidth="150.0" />
+         </children>
+      </VBox>
+      <VBox layoutX="24.0" layoutY="66.0" prefHeight="62.0" prefWidth="148.0">
+         <children>
+            <Label text="Tipo da Carne" />
+            <RadioButton fx:id="rdbBovina" mnemonicParsing="false" text="Bovina" />
+            <RadioButton fx:id="rdbFrango" mnemonicParsing="false" text="Frango" />
+            <RadioButton fx:id="rdbSoja" mnemonicParsing="false" text="Soja" />
+         </children>
+      </VBox>
+      <VBox layoutX="21.0" layoutY="149.0" prefHeight="70.0" prefWidth="148.0">
+         <children>
+            <Label text="Selecione Adicionais" />
+            <CheckBox fx:id="ckbQueijo" mnemonicParsing="false" text="Queijo" />
+            <CheckBox fx:id="cknSalada" mnemonicParsing="false" text="Salada" />
+            <CheckBox fx:id="ckbBacon" mnemonicParsing="false" text="Bacon" />
+            <CheckBox fx:id="ckbMolho" mnemonicParsing="false" text="Molho" />
+         </children>
+      </VBox>
+      <VBox layoutX="21.0" layoutY="251.0" prefHeight="33.0" prefWidth="142.0">
+         <children>
+            <Label text="Digite Seu Nome" />
+            <TextField fx:id="txtNome" />
+         </children>
+      </VBox>
+      <Button layoutX="44.0" layoutY="326.0" mnemonicParsing="false" onAction="#realizarPedido" prefHeight="26.0" prefWidth="108.0" text="Finalizar Pedido" />
+      <AnchorPane layoutX="277.0" layoutY="38.0" prefHeight="324.0" prefWidth="200.0">
+         <children>
+            <Label layoutX="70.0" layoutY="14.0" text="Seu Pedido" />
+            <Label fx:id="lblNomePedido" layoutX="22.0" layoutY="45.0" prefHeight="18.0" prefWidth="60.0" />
+            <Label fx:id="lblPao" layoutX="22.0" layoutY="83.0" />
+            <Label layoutX="22.0" layoutY="121.0" />
+            <Label fx:id="lblSalada" layoutX="68.0" layoutY="153.0" />
+            <Label layoutX="22.0" layoutY="182.0" text="Molho:" />
+            <Label layoutX="22.0" layoutY="153.0" text="Salada:" />
+            <Label fx:id="lblMolho" layoutX="68.0" layoutY="182.0" />
+            <Label layoutX="22.0" layoutY="212.0" text="Bacon:" />
+            <Label fx:id="lblBacon" layoutX="68.0" layoutY="212.0" />
+            <Label layoutX="22.0" layoutY="241.0" text="Queijo:" />
+            <Label fx:id="lblQueijo" layoutX="70.0" layoutY="241.0" />
+            <Label layoutX="22.0" layoutY="276.0" text="Carne:" />
+            <Label fx:id="lblCarne" layoutX="70.0" layoutY="276.0" />
+         </children>
+      </AnchorPane>
+      <Label text="Label" />
+   </children>
+</AnchorPane>

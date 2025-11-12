@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" prefHeight="281.0" prefWidth="319.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <children>
+      <Label text="Calculadora" />
+      <VBox prefHeight="18.0" prefWidth="195.0">
+         <children>
+            <Label text="Digite um número" />
+            <TextField fx:id="primeiroNumero" />
+         </children>
+      </VBox>
+      <VBox prefHeight="26.0" prefWidth="185.0">
+         <children>
+            <Label text="Digite a operação" />
+            <TextField fx:id="operacaoEscolhida" />
+         </children>
+      </VBox>
+      <VBox prefHeight="43.0" prefWidth="219.0">
+         <children>
+            <Label text="DIgite um número" />
+            <TextField fx:id="segundoNumero" />
+            <Button mnemonicParsing="false" onAction ="#onHelloButtonClick" text="Calcular" />
+         </children>
+      </VBox>
+      <VBox prefHeight="19.0" prefWidth="257.0">
+         <children>
+            <Label text="O resultado é:" />
+            <Label fx:id="resultadoFinal" />
+         </children>
+      </VBox>
+   </children>
+</VBox>

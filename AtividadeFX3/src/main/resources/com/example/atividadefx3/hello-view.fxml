@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.atividadefx3.HelloController">
+   <children>
+      <Label layoutX="286.0" layoutY="31.0" text="Cadastro de Pessoa" />
+      <VBox layoutX="240.0" layoutY="91.0" prefHeight="10.0" prefWidth="160.0">
+         <children>
+            <Label text="Nome" />
+            <TextField fx:id="txtNome" />
+         </children>
+      </VBox>
+      <VBox layoutX="242.0" layoutY="147.0" prefHeight="43.0" prefWidth="160.0">
+         <children>
+            <Label text="Idade" />
+            <TextField fx:id="txtIdade" />
+         </children>
+      </VBox>
+      <VBox layoutX="242.0" layoutY="208.0" prefHeight="37.0" prefWidth="160.0">
+         <children>
+            <Label text="Sexo" />
+            <TextField fx:id="txtSexo" />
+         </children>
+      </VBox>
+      <ComboBox layoutX="-361.0" layoutY="-73.0" prefWidth="150.0" />
+      <VBox layoutX="244.0" layoutY="270.0" prefHeight="72.0" prefWidth="177.0">
+         <children>
+            <Label prefHeight="42.0" prefWidth="177.0" text="Você gosta de praticar esportes?" />
+            <CheckBox fx:id="ckbSim" mnemonicParsing="false" text="Sim" />
+            <CheckBox fx:id="ckbNao" mnemonicParsing="false" text="Não" />
+         </children>
+      </VBox>
+      <Button layoutX="296.0" layoutY="351.0" mnemonicParsing="false" onAction="#analisar" text="Analisar" />
+      <VBox layoutX="26.0" layoutY="34.0" prefHeight="267.0" prefWidth="178.0">
+         <children>
+            <Label fx:id="anlNome" text="Label" />
+            <Separator orientation="VERTICAL" prefHeight="23.0" prefWidth="26.0" />
+            <Label fx:id="anlIdade" text="Label" />
+            <Separator orientation="VERTICAL" prefHeight="39.0" prefWidth="27.0" />
+            <Label fx:id="anlSexo" text="Label" />
+            <Separator orientation="VERTICAL" prefHeight="28.0" prefWidth="0.0" />
+            <Label fx:id="anlEsporte" text="Label" />
+            <Separator orientation="VERTICAL" prefHeight="17.0" prefWidth="3.0" />
+            <Label fx:id="anlMaiorDeIdade" text="Label" />
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

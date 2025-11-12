@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.consumofx.HelloController">
+   <children>
+      <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0">
+         <children>
+            <AnchorPane layoutX="241.0" layoutY="81.0" prefWidth="176.0">
+               <children>
+                  <StackPane>
+                     <children>
+                        <VBox prefHeight="35.0" prefWidth="176.0">
+                           <children>
+                              <Label prefHeight="17.0" prefWidth="173.0" text="Quantidade de kWh consumido:" />
+                              <SplitPane>
+                                 <items>
+                                    <TextField fx:id="txtKwh" />
+                                 </items>
+                              </SplitPane>
+                           </children>
+                        </VBox>
+                     </children>
+                  </StackPane>
+               </children>
+            </AnchorPane>
+            <VBox layoutX="241.0" layoutY="28.0" prefHeight="32.0" prefWidth="100.0">
+               <children>
+                  <Label prefHeight="17.0" prefWidth="98.0" text="Digite seu nome:" />
+                  <TextField fx:id="txtNome" />
+               </children>
+            </VBox>
+            <ComboBox fx:id="cbxResidencia" layoutX="225.0" layoutY="143.0" prefWidth="150.0" promptText="Tipo de Residencia " />
+            <Button layoutX="265.0" layoutY="188.0" mnemonicParsing="false" onAction="#calcularConsumo" text="Calcular" />
+            <Label fx:id="lblResultado" layoutX="197.0" layoutY="255.0" prefHeight="17.0" prefWidth="243.0" />
+         </children>
+      </AnchorPane>
+   </children>
+</StackPane>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.atividadefx4.HelloController">
+   <children>
+      <VBox layoutX="57.0" layoutY="3.0" prefHeight="22.0" prefWidth="100.0">
+         <children>
+            <Label text="Digite Seu nome" />
+         </children>
+      </VBox>
+      <HBox layoutX="14.0" layoutY="78.0" prefHeight="26.0" prefWidth="215.0">
+         <children>
+            <TextField fx:id="primeiroNumero" prefHeight="26.0" prefWidth="35.0" />
+            <Separator prefHeight="0.0" prefWidth="15.0" />
+            <TextField fx:id="segundoNumero" prefHeight="26.0" prefWidth="36.0" />
+            <Separator prefHeight="0.0" prefWidth="20.0" />
+            <TextField fx:id="terceiroNumero" prefHeight="26.0" prefWidth="33.0" />
+            <Separator prefHeight="0.0" prefWidth="22.0" />
+            <TextField fx:id="quartoNumero" prefHeight="26.0" prefWidth="38.0" />
+         </children>
+      </HBox>
+      <Label layoutX="11.0" layoutY="48.0" text="Digite Suas Nota(Não utilize virgula)" />
+      <TextField fx:id="txtNome" layoutX="32.0" layoutY="22.0" />
+      <Button layoutX="60.0" layoutY="127.0" mnemonicParsing="false" onAction="#calcularMedia" text="Calcular Media" />
+      <Label fx:id="lblResultado" layoutX="18.0" layoutY="181.0" prefHeight="18.0" prefWidth="215.0" text="Label" />
+   </children>
+</AnchorPane>
